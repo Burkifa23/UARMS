@@ -84,6 +84,8 @@
     </ClCompile>
     <Link>
       <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
@@ -96,6 +98,8 @@
     </ClCompile>
     <Link>
       <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -108,6 +112,8 @@
     </ClCompile>
     <Link>
       <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -120,9 +126,130 @@
     </ClCompile>
     <Link>
       <AdditionalDependencies />
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>main</EntryPointSymbol>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="frmAtRisk.cpp" />
+    <ClCompile Include="frmAttendance.cpp" />
+    <ClCompile Include="frmChangePassword.cpp" />
+    <ClCompile Include="frmCourseRegistration.cpp" />
+    <ClCompile Include="frmCourses.cpp" />
+    <ClCompile Include="frmDepartment.cpp" />
+    <ClCompile Include="frmFees.cpp" />
+    <ClCompile Include="frmFinalGrades.cpp" />
+    <ClCompile Include="frmGradeRequests.cpp" />
+    <ClCompile Include="frmGradingScheme.cpp" />
+    <ClCompile Include="frmGraduatingList.cpp" />
+    <ClCompile Include="frmMain.cpp" />
+    <ClCompile Include="frmMyFees.cpp" />
+    <ClCompile Include="frmMyGrades.cpp" />
+    <ClCompile Include="frmOfferings.cpp" />
+    <ClCompile Include="frmProgrammes.cpp" />
+    <ClCompile Include="frmRequestReview.cpp" />
+    <ClCompile Include="frmScoreEntry.cpp" />
+    <ClCompile Include="frmStaff.cpp" />
+    <ClCompile Include="frmStudent.cpp" />
+    <ClCompile Include="frmTerms.cpp" />
+    <ClCompile Include="frmTranscript.cpp" />
+    <ClCompile Include="mainProgram.cpp" />
+    <ClCompile Include="newFrmLogin.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data">
+      <HintPath>lib\mysql.data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AcademicTerm.h" />
+    <ClInclude Include="CsvExport.h" />
+    <ClInclude Include="DatabaseManager.h" />
+    <ClInclude Include="Enums.h" />
+    <ClInclude Include="Faculty.h" />
+    <ClInclude Include="frmAtRisk.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmAttendance.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmChangePassword.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmCourseRegistration.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmCourses.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmDepartment.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmFees.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmFinalGrades.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmGradeRequests.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmGradingScheme.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmGraduatingList.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmMain.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmMyFees.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmMyGrades.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmOfferings.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmProgrammes.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmRequestReview.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmScoreEntry.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmStaff.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmStudent.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmTerms.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="frmTranscript.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="GradeChangeRequest.h" />
+    <ClInclude Include="Grading.h" />
+    <ClInclude Include="GraduatingList.h" />
+    <ClInclude Include="newFrmLogin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Person.h" />
+    <ClInclude Include="PersonFactory.h" />
+    <ClInclude Include="Staff.h" />
+    <ClInclude Include="Student.h" />
+    <ClInclude Include="Transcript.h" />
+    <ClInclude Include="UserAccount.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
